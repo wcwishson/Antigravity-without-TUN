@@ -1,8 +1,8 @@
 # Release Notes
 
-## v0.1.0 - First Public Preview
+## v1.0.0 - First Public Release
 
-This is the first public preview of Antigravity without TUN.
+This is the first public release of Antigravity without TUN.
 
 It is meant for Windows users who:
 
@@ -33,7 +33,7 @@ To undo the installation, double-click `Uninstall.cmd`.
 
 ### Important Notes
 
-This is an early preview. It does not enable TUN and it is not a universal per-process proxy. It only targets the Antigravity no-TUN login/networking problem with a local Clash/Mihomo proxy.
+This release does not enable TUN and it is not a universal per-process proxy. It only targets the Antigravity no-TUN login/networking problem with a local Clash/Mihomo proxy.
 
 If anything breaks, run `Uninstall.cmd` first.
 

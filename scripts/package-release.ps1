@@ -21,6 +21,7 @@ Get-ChildItem -LiteralPath (Join-Path $packageRoot 'bin') -Recurse -Filter '*.pd
 Copy-Item -LiteralPath (Join-Path $repoRoot 'Install.cmd') -Destination $packageRoot -Force
 Copy-Item -LiteralPath (Join-Path $repoRoot 'Uninstall.cmd') -Destination $packageRoot -Force
 Copy-Item -LiteralPath (Join-Path $repoRoot 'README.md') -Destination $packageRoot -Force
+Copy-Item -LiteralPath (Join-Path $repoRoot 'RELEASE_NOTES.md') -Destination $packageRoot -Force
 New-Item -ItemType Directory -Force -Path (Join-Path $packageRoot 'scripts') | Out-Null
 Copy-Item -LiteralPath (Join-Path $repoRoot 'scripts\common.ps1') -Destination (Join-Path $packageRoot 'scripts') -Force
 Copy-Item -LiteralPath (Join-Path $repoRoot 'scripts\install.ps1') -Destination (Join-Path $packageRoot 'scripts') -Force
